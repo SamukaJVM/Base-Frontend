@@ -181,7 +181,7 @@ for (let g = 20; g > 10; g--) {
 // 15 - Continue
 console.log("Continue ==");
 
-for (s = 0; s < 10; s++) {
+for (let s = 0; s < 10; s++) {
     if (s % 2 === 0) {
         console.log("Número par! = " + s);
         continue;

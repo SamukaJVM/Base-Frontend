@@ -312,7 +312,7 @@ h2 {
 }
 
 .monospace {
-    font-style: "Courier New";
+    font-family: "Courier New";
 }
 
 .cursive {
@@ -380,7 +380,7 @@ h2 {
 }
 
 /* Escondendo elementos */
-.invisible- {
+.invisible {
     display: none;
     /* propriedade invisivel*/
     color: #16c516;
