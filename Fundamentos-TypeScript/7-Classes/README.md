@@ -1,0 +1,24 @@
+# Classes com TypeScript
+
+- [ ] 01. Introdução da seção
+- [ ] 02. Campos em classes
+- [ ] 03. Constructor
+- [ ] 04. Propriedades readonly
+- [ ] 05. Herança e super
+- [ ] 06. Métodos
+- [ ] 07. O this em classes
+- [ ] 08. Getters
+- [ ] 09. Setters
+- [ ] 10. Herdando interfaces
+- [ ] 11. Override de métodos
+- [ ] 12. Sobre a visibilidade de propriedades e métodos
+- [ ] 13. Visibilidade: public
+- [ ] 14. Visibilidade: protected
+- [ ] 15. Visibilidade: private
+- [ ] 16. Static members
+- [ ] 17. Generic class
+- [ ] 18. Parameter properties
+- [ ] 19. Class expressions
+- [ ] 20. Classe abstrata
+- [ ] 21. Relação entre classes
+- [ ] 22. Conclusão da seção

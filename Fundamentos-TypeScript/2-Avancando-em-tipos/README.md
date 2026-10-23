@@ -1,0 +1,24 @@
+# Avançando em tipos
+
+- [ ] 01. Introdução da seção
+- [ ] 02. Arrays
+- [ ] 03. Outra sintaxe para Arrays
+- [ ] 04. O tipo any
+- [ ] 05. Tipo de parâmetro
+- [ ] 06. Tipo de retorno
+- [ ] 07. Funções anônimas
+- [ ] 08. Tipos de objetos
+- [ ] 09. Propriedades opcionais
+- [ ] 10. Validação de parâmetro opcional
+- [ ] 11. Union type
+- [ ] 12. Avançando em Union types
+- [ ] 13. Type alias
+- [ ] 14. Introdução as Interfaces
+- [ ] 15. Type alias x Interface
+- [ ] 16. Literal types
+- [ ] 17. Non null assertion operator
+- [ ] 18. BigInt
+- [ ] 19. Symbol
+- [ ] 20. Conclusão da seção
+- [ ] 21. O que falta para você ser um Programador?
+- [ ] 22. Você ainda não é Dev Júnior?
