@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso JavaScript</title>
+    <!-- Instalando o axios -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <!-- Global Instance -->
+    <!-- <script src="js/global.js"></script> -->
+    <!-- Custom instance -->
+    <script src="js/custom.js"></script>
+    <!-- Interceptors -->
+    <script src="js/interceptors.js"></script>
+    <script src="js/scripts.js" defer></script>
+</head>
+
+<body>
+    <h1>Utilizando Axios em JavaScript</h1>
+    <!-- Post -->
+    <h2>Insira um novo Post:</h2>
+    <form id="post-form">
+        <div>
+            <input type="text" id="title" placeholder="Digite o título" />
+        </div>
+        <div>
+            <textarea id="body" placeholder="Aqui vai o texto..."></textarea>
+        </div>
+        <input type="submit" value="Criar post" />
+    </form>
+    <!-- Inserindo dados(imprimir dados na tela) -->
+    <div id="user-container"></div>
+</body>
+
+</html>
