@@ -1,0 +1,132 @@
+"use strict";
+// 1 - arrays
+console.log(" === Arrays ==");
+let numeros1 = [1, 2, 3];
+numeros1.push(5);
+console.log(numeros1[2]);
+const nomes1 = ['Matheus', 'Pedro'];
+console.log(nomes1[0]);
+// 2 - outra sintaxe de array
+console.log(" === outra sintaxe de array ==");
+const numbers = [100, 200];
+numbers.push(200);
+console.log(numbers[1]);
+// 3 - any
+console.log(" === any ==");
+const arr = [1, 'teste', true, { nome: 'Matheus' }];
+console.log(arr);
+arr.push([1, 2, 3]);
+console.log(arr);
+// 4 - parametro de funcao
+console.log(" === parametro de funcao ==");
+function soma(a, b) {
+    console.log(a + b);
+}
+soma(4, 5);
+// 5 - retorno de funcao
+console.log(" === retorno de funcao ==");
+function greeting(name) {
+    return `Olá ${name}!`;
+}
+console.log(greeting('Matheus'));
+// 6 - funcoes anonimas
+console.log(" === funcoes anonimas ==");
+setTimeout(function () {
+    const sallary = 1000;
+}, 100);
+// 7 - tipos de objetos
+console.log(" === tipos de objetos ==");
+function passCoordinates(coord) {
+    console.log('X coordinates: ' + coord.x);
+    console.log('X coordinates: ' + coord.y);
+}
+const objCoord = { x: 10, y: 5 };
+passCoordinates(objCoord);
+// 8 - propriedades opcionais
+console.log(" === propriedades opcionais ==");
+function showNumbers(a, b, c) {
+    console.log('A: ' + a);
+    console.log('B: ' + b);
+    console.log('C: ' + c);
+}
+showNumbers(1, 2, 3);
+showNumbers(4, 8);
+// 9 - validando parâmetro opcional
+console.log(" === validando parâmetro opcional ==");
+function advancedGreeting(firstName, lastName) {
+    if (lastName !== undefined) {
+        console.log(`Olá, ${firstName} ${lastName}, tudo bem?`);
+    }
+    console.log(`Olá, ${firstName}, tudo bem?`);
+}
+advancedGreeting('Matheus', 'Battisti');
+advancedGreeting('João');
+// 10 - union type
+console.log(" === union type ==");
+function showBalance(balance) {
+    console.log(`O saldo da conta é R$${balance}`);
+}
+showBalance(500);
+showBalance('100');
+// 11 - mais sobre union types
+console.log(" === mais sobre union types ==");
+function showUserRole(role) {
+    if (typeof role === 'boolean') {
+        console.log('Usuário não aprovado!');
+    }
+    console.log(`O usuário é um: ${role}`);
+}
+showUserRole(false);
+showUserRole('Admin');
+showUserRole('Editor');
+// 12 - type alias
+console.log(" === type alias ==");
+function showId(id) {
+    console.log(`O ID é: ${id}`);
+}
+showId('15');
+showId(20);
+function userDetails(user) {
+    console.log(`Nome: ${user.name}`);
+    console.log(`Sobrenome: ${user.surname}`);
+}
+userDetails({ name: 'Matheus', surname: 'Battisti' });
+// 13 - interfaces
+console.log(" === interfaces ==");
+function showCoords(obj) {
+    console.log(`x: ${obj.x}, y: ${obj.y}, z: ${obj.z}`);
+}
+const itemCoords = {
+    x: 10,
+    y: 15,
+    z: 12,
+};
+showCoords(itemCoords);
+// 14 - interface x type alias
+console.log(" === interface x type alias ==");
+const randomNumber = 10;
+const somePerson = { name: 'João', age: 25 };
+console.log(somePerson);
+// 15 - literal types
+console.log(" === literal types ==");
+let test;
+test = 'testando';
+function showDirection(direction) {
+    console.log(`The direction is: ${direction}`);
+}
+showDirection('left');
+showDirection('center');
+// 16 - non-null assertion
+console.log(" === non-null assertion ==");
+const p = document.getElementById('some-p');
+console.log(p.innerText);
+// 17 - big int
+console.log(" === big int ==");
+let n;
+n = 1000n;
+console.log(n + 10n);
+// 17 - symbol
+console.log(" === symbol ==");
+let symbolA = Symbol('a');
+let symbolB = Symbol('a');
+console.log(symbolA === symbolB);

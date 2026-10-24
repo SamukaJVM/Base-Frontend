@@ -1,0 +1,68 @@
+"use strict";
+// 1 - Generics
+console.log(" === Generics ==");
+function showData(arg) {
+    return `O dado é: ${arg}`;
+}
+console.log(showData(5));
+console.log(showData('teste'));
+// 2 - constraint em generic
+console.log(" === constraint em generic ==");
+function showProductName(obj) {
+    return `O nome do produto é: ${obj.name}`;
+}
+const myObj = { name: 'Porta', cor: 'Branca' };
+const secondObj = { name: 'Carro', rodas: 4 };
+const thirdObj = { price: 19.99, qty: 10 };
+console.log(showProductName(myObj));
+console.log(showProductName(secondObj));
+// console.log(showProductName(thirdObj))
+// 3 - generics com interface
+console.log(" === generics com interface ==");
+const myCar = { name: 'Fusca', wheels: 4, engine: 1 };
+const myPen = { name: 'Caneta Bic', wheels: false, engine: false };
+console.log(myCar);
+console.log(myPen);
+// 4 - type parameters
+console.log(" === type parameters ==");
+function getSomeKey(obj, key) {
+    return `A chave ${String(key)} tem o valor ${obj[key]}`;
+}
+const server = {
+    hd: '2TB',
+    ram: '32GB',
+};
+console.log(getSomeKey(server, 'ram'));
+// 5 - keyof type operator
+console.log(" === keyof type operator ==");
+function showCharName(obj, name) {
+    return `${obj[name]}`;
+}
+const myChar = {
+    name: 'Matheus',
+    age: 30,
+    hasDriveLicense: true,
+};
+console.log(showCharName(myChar, 'name'));
+// 6 - typeof type operator
+console.log(" === typeof type operator ==");
+const userName = 'Matheus';
+const userName2 = 'João';
+const userName4 = 'Joaquim';
+// 7 - indexed access types
+console.log(" === indexed access types ==");
+const newTruck = {
+    km: 10000,
+    kg: 5000,
+    description: 'Caminhão para pouca carga',
+};
+function showTruckKm(km) {
+    console.log(`O caminhão já rodou ${km} kms`);
+}
+showTruckKm(newTruck.km);
+// 8 - conditional types
+console.log(" === conditional types ==");
+const someVar = 1;
+// 9 - template literal types
+console.log(" === template literal types ==");
+const testing = "some text";
