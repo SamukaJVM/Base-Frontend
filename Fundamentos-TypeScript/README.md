@@ -11,7 +11,6 @@
 * 08: Type inference e Type annotation
 * 09: Arquivo de configuração do TS
 * 10: Compilação automática
-* 11: Conclusão da seção
 
 #### 2-Avancando-em-tipos
 * 01: Introdução da seção
@@ -33,9 +32,6 @@
 * 17: Non null assertion operator
 * 18: BigInt
 * 19: Symbol
-* 20: Conclusão da seção
-* 21: O que falta para você ser um Programador?
-* 22: Você ainda não é Dev Júnior?
 
 #### 3-Narrowing
 * 01: Introdução da seção
@@ -44,7 +40,6 @@
 * 04: Checando se valor existe
 * 05: Operador instanceof
 * 06: Operador in
-* 07: Conclusão da seção
 
 #### 4-Funcoes
 * 01: Introdução
@@ -59,7 +54,6 @@
 * 10: O tipo never
 * 11: Rest operator com TS
 * 12: Destructuring com TS
-* 13: Conclusão da seção
 
 #### 5-Object-Types
 * 01: Introdução da seção
@@ -73,7 +67,6 @@
 * 09: Readonly array
 * 10: Tuplas
 * 11: Tuplas com readonly
-* 12: Conclusão da seção
 
 #### 6-Criacao-de-tipos
 * 01: Introdução da seção
@@ -87,7 +80,6 @@
 * 09: Indexed access types
 * 10: Conditional types
 * 11: Template literals type
-* 12: Conclusão da seção
 
 #### 7-Classes
 * 01: Introdução da seção
@@ -111,7 +103,6 @@
 * 19: Class expressions
 * 20: Classe abstrata
 * 21: Relação entre classes
-* 22: Conclusão da seção
 
 #### 8-Modulos
 * 01: Introdução da seção
@@ -122,7 +113,6 @@
 * 06: Alias de importação
 * 07: Importando diversos itens
 * 08: Importando tipos
-* 09: Conclusão da seção
 
 #### 9-Decorators
 * 01: Introdução da seção
@@ -136,7 +126,6 @@
 * 09: Exemplo real com Class decorator
 * 10: Exemplo real com Method decorator
 * 12: Exemplo real com Property decorator
-* 13: Conclusão da seção
 
 ## Como executar
 
